@@ -1,4 +1,4 @@
-# Benchmarking Gower, Euclidean, and Cosine Distances for Similarity-Based Grouping of Ayurvedic Patient Case Records
+# Benchmarking Gower, Euclidean, and Cosine Distances for Similarity-Based Grouping of Ayurvedic Patient Case Records/ Patient Case Record Management System
 
 **Author:** Sreevyas C S (Reg No: `12400848`, B.Tech CSE — AI & ML, Lovely Professional University)  
 **Supervisor:** Dr. Bhupinder Singh  
